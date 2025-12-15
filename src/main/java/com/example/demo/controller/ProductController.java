@@ -20,7 +20,7 @@ public class ProductController {
         return productService.create(product);
     }
 
-    // GET /objects
+    // GET /objects///////
     @GetMapping
     public List<Product> getAll() {
         return productService.findAll();
